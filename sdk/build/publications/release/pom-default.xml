@@ -9,7 +9,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>com.openwearables.health</groupId>
   <artifactId>sdk</artifactId>
-  <version>0.1.0</version>
+  <version>0.11.1</version>
   <packaging>aar</packaging>
   <name>Open Wearables Health SDK</name>
   <description>Android SDK for reading and syncing health data from Samsung Health and Health Connect</description>
@@ -82,9 +82,9 @@
       <scope>runtime</scope>
     </dependency>
     <dependency>
-      <groupId>com.google.code.gson</groupId>
-      <artifactId>gson</artifactId>
-      <version>2.10.1</version>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-serialization-json</artifactId>
+      <version>1.7.3</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>

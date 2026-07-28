@@ -3,7 +3,7 @@
   "component": {
     "group": "com.openwearables.health",
     "module": "sdk",
-    "version": "0.1.0",
+    "version": "0.11.1",
     "attributes": {
       "org.gradle.status": "release"
     }
@@ -33,13 +33,13 @@
       ],
       "files": [
         {
-          "name": "sdk-0.1.0.aar",
-          "url": "sdk-0.1.0.aar",
-          "size": 198447,
-          "sha512": "79782b4a561013d43835cbabd9476276ae74384d974dd8e972e253f22a61eb28b59ddf066683c5cf930170634fc17acfb0fa7c701360ae1ccc64827de96a4d48",
-          "sha256": "a08d1b2f4c92aac48a37fba25e19ed27f746ec20075afa12016574fd3a3b1309",
-          "sha1": "75eecc596e753b7b12683212b733933b601bbdf9",
-          "md5": "e5f3a4514838d5ad43bd39aa58625465"
+          "name": "sdk-0.11.1.aar",
+          "url": "sdk-0.11.1.aar",
+          "size": 266084,
+          "sha512": "8516bb812bbe3a76e23a85d4c0ae95268e7f76d125b7bdcbd6d043851a546d3e61db3e62deb45fd73b54201974b3ce7c751a49f3677940b4a29322f1b88e3623",
+          "sha256": "67e46b3b30b56eb86febf9168198ade804778ac2833ced815b971509c10da10f",
+          "sha1": "f58120b0222ca89d052dd0643ceb01add39f45e5",
+          "md5": "158af07a627293b1a874bd8fcc629f77"
         }
       ]
     },
@@ -123,10 +123,10 @@
           }
         },
         {
-          "group": "com.google.code.gson",
-          "module": "gson",
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
           "version": {
-            "requires": "2.10.1"
+            "requires": "1.7.3"
           }
         },
         {
@@ -146,13 +146,13 @@
       ],
       "files": [
         {
-          "name": "sdk-0.1.0.aar",
-          "url": "sdk-0.1.0.aar",
-          "size": 198447,
-          "sha512": "79782b4a561013d43835cbabd9476276ae74384d974dd8e972e253f22a61eb28b59ddf066683c5cf930170634fc17acfb0fa7c701360ae1ccc64827de96a4d48",
-          "sha256": "a08d1b2f4c92aac48a37fba25e19ed27f746ec20075afa12016574fd3a3b1309",
-          "sha1": "75eecc596e753b7b12683212b733933b601bbdf9",
-          "md5": "e5f3a4514838d5ad43bd39aa58625465"
+          "name": "sdk-0.11.1.aar",
+          "url": "sdk-0.11.1.aar",
+          "size": 266084,
+          "sha512": "8516bb812bbe3a76e23a85d4c0ae95268e7f76d125b7bdcbd6d043851a546d3e61db3e62deb45fd73b54201974b3ce7c751a49f3677940b4a29322f1b88e3623",
+          "sha256": "67e46b3b30b56eb86febf9168198ade804778ac2833ced815b971509c10da10f",
+          "sha1": "f58120b0222ca89d052dd0643ceb01add39f45e5",
+          "md5": "158af07a627293b1a874bd8fcc629f77"
         }
       ]
     },
@@ -166,13 +166,13 @@
       },
       "files": [
         {
-          "name": "sdk-0.1.0-sources.jar",
-          "url": "sdk-0.1.0-sources.jar",
-          "size": 32804,
-          "sha512": "cce14db8ae64d06427b7cb2819876baca64a4ea5105d09e256945a5ccf7d845a5c6ed7b98c3fa8127ed99b6efe9856f9149bb7b684c094ca5a7dd5cb900e0651",
-          "sha256": "bf2f7cf9fb1761e9f15fdbc730faea5ee596fc430ef61e919ee8d37ea6bdc4c7",
-          "sha1": "7fee6b62315b9d685fb9b00448704c2e3165dbda",
-          "md5": "8de809beeed13a1266a4d443337a82a2"
+          "name": "sdk-0.11.1-sources.jar",
+          "url": "sdk-0.11.1-sources.jar",
+          "size": 42252,
+          "sha512": "6b94791c703ee534aa7966a81d4daac61243ad7338d1aaee276e7ebb8470fb87229ff2a36f484247fc6d2f965d15f54824fed93ba4fb95bcaba2f94b601844a5",
+          "sha256": "d8282b3bc66c418659a3c7ad3c141842c6708fc314a8520dda6a452e9488b14a",
+          "sha1": "558d4ea8eb5fee996af0b6439d66db47610e23bb",
+          "md5": "e79fb3cb1f455fb0f51933ab5b8e444d"
         }
       ]
     }

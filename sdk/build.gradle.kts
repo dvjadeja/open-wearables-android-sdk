@@ -91,9 +91,17 @@ afterEvaluate {
         }
 
         repositories {
+            mavenLocal()
+
             maven {
-                name = "mavenLocal"
-                url = uri("${System.getProperty("user.home")}/.m2/repository")
+                name = "GitHubPackages"
+
+                url = uri("https://maven.pkg.github.com/dvjadeja/open-wearables-android-sdk")
+
+                credentials {
+                    username = project.findProperty("gpr.user") as String?
+                    password = project.findProperty("gpr.key") as String?
+                }
             }
         }
     }
